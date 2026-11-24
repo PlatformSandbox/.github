@@ -14,7 +14,7 @@
 
 ## Related tickets
 
-> Link to Shortcut/Jira Ticket Goes Here
+> Link to Jira Ticket Goes Here
 
 ## Checklists
 
@@ -32,7 +32,7 @@
 - [ ]  This branch has been rebased off master to be current.
 
 ### Tracking 
-- [ ]  Issue from Shortcut/Jira has a link to this pull request.
+- [ ]  Issue from Jira has a link to this pull request.
 - [ ]  This PR has a link to the issue in Shortcut.
 
 ### QA
